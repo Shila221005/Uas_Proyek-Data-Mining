@@ -1,0 +1,11 @@
+plotly
+scikit-learn
+reportlab
+pypdf
+sentence-transformers
+chromadb
+google-generativeai
+langchain
+langchain-community
+langchain-chroma
+langchain-google-genai
